@@ -1,0 +1,195 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #E0F2F1;
+    margin: 0;
+    padding: 0;
+    color: #1f3d3d;
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    padding: 30px 20px 15px;
+    background: linear-gradient(to right, #cce7e8, #79a7a8);
+    border-bottom: 3px solid #1a4d4d;
+}
+
+header h1 {
+    font-size: 39px;
+    margin-bottom: 5px;
+    color: #1a4d4d;
+}
+
+header p {
+    font-size: 16px;
+    margin-top: 0;
+    font-style: italic;
+    color: #2f5f5f;
+    padding-top: 10px;
+}
+
+/* ===== Navigation ===== */
+header table {
+    margin: 15px auto;
+    
+}
+
+header td {
+    padding: 8px 15px;
+}
+
+header a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #004d40;
+    border-collapse: collapse;
+    overflow: hidden;
+    
+    
+}
+
+header a:hover {
+    color: #ffffff;
+    background-color: #00796b;
+    padding: 6px 10px;
+    border-radius: 5px;
+    
+}
+
+/* ===== Section Styling ===== */
+section {
+    width: 65%;
+    margin: 40px auto;
+    padding: 25px;
+    background: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+section:hover {
+    transform: scale(1.02);
+    box-shadow: 0px 0px 20px rgba(0, 121, 107, 0.4);
+    border: 2px solid rgba(62, 137, 150);
+    
+}
+
+/* ===== Headings ===== */
+section h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #004d40;
+    border-bottom: 2px solid #00796b;
+    padding-bottom: 5px;
+}
+
+/* ===== Paragraphs ===== */
+section p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align:justify ;
+    margin-bottom: 15px;
+}
+
+/* ===== Ordered List (Courses) ===== */
+ol {
+    padding-left: 20px;
+}
+
+ol li {
+    font-size: 18px;
+    color: #00695c;
+    margin-top: 15px;
+}
+
+/* ===== Unordered List (Goals) ===== */
+ul {
+    padding-left: 20px;
+    font-size: 16px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    text-align: center;
+    background: linear-gradient(to right, #cce7e8, #79a7a8);
+    border-top: 3px solid #1a4d4d;
+    color: #004d40;
+    font-size: 14px;
+}
+
+/* ===== Social Icons ===== */
+footer img {
+    margin: 0 10px;
+    cursor: pointer;
+    transition: transform 0.3s;
+    padding-top: 10px;
+}
+
+footer img:hover {
+    transform: scale(1.5);
+}
+@media (max-width: 768px) {
+
+    /* Header */
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+        word-break: break-word;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    /* Navigation */
+    header table {
+        width: 100%;
+    }
+
+    header tr {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header td {
+        padding: 8px 0;
+    }
+
+    /* Grades Table */
+    table {
+        width: 95%;
+    }
+
+    /* Make table scroll instead of breaking */
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+
+    footer img {
+        width: 28px;
+        margin: 5px;
+    }
+}

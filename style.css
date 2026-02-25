@@ -1,0 +1,173 @@
+
+/* ===== Global Styling ===== */
+.page-body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #e6f2f2;
+    color: #222;
+    line-height: 1.6;
+}
+
+
+/* ===== Header ===== */
+.main-header {
+    text-align: center;
+    padding: 30px 20px 15px;
+    background: linear-gradient(to right, #cce7e8, #79a7a8);
+    border-bottom: 3px solid #1a4d4d;
+}
+
+.site-title {
+    font-size: 32px;
+    margin-bottom: 5px;
+    color: #1a4d4d;
+    
+}
+
+.site-tagline {
+    font-style: italic;
+    color: #555;
+}
+
+/* ===== Navigation ===== */
+.nav-link{
+    text-decoration: none;
+    font-weight: 600;
+    color: #004d40;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff;
+    background-color: #00796b;
+}
+
+/* ===== Sections ===== */
+
+.section-box {
+    width: 85%;
+    margin: 25px auto;
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 22px rgba(0, 0, 0, 0.15);
+    transition: 0.4s ease;
+}
+
+.section-box:hover {
+    box-shadow:0 0 22px rgba(0, 150, 200, 0.5);
+    transform: scale(1.01);
+    border: 2px solid #167aa8;
+}
+
+
+.section-title.purple {
+    color:  #004d40;;
+    border-bottom: 2px solid #00796b;
+}
+
+.section-title.darkred {
+    color:  #004d40;;
+    border-bottom: 2px solid #00796b;
+}
+
+.section-text,
+.feature-list {
+    font-size: 17px;
+    color: #333;
+}
+
+/* ===== Motivation ===== */
+.quote-text {
+    font-style: italic;
+    font-size: 18px;
+    color: #444;
+    margin-left: 40px;
+}
+
+/* ===== Footer ===== */
+.main-footer {
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 20px;
+    font-size: 15px;
+    background: linear-gradient(to right, #cce7e8, #79a7a8);
+    border-top: 3px solid #1a4d4d;
+    color: #0d3d3d;
+}
+
+/* ===== Social Icons ===== */
+.social-icons img {
+    width: 35px;
+    margin: 0 10px;
+    transition: transform 0.3s;
+}
+
+.social-icons img:hover {
+    transform: scale(1.2);
+}
+
+/* ===== Responsive Design ===== */
+
+
+@media (max-width: 768px) {
+
+    /* Header */
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+        word-break: break-word;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    /* Navigation */
+    header table {
+        width: 100%;
+    }
+
+    header tr {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header td {
+        padding: 8px 0;
+    }
+
+    /* Grades Table */
+    table {
+        width: 95%;
+    }
+
+    /* Make table scroll instead of breaking */
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+
+    footer img {
+        width: 28px;
+        margin: 5px;
+    }
+}

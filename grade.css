@@ -1,0 +1,193 @@
+/* ===== Global Styles ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #E0F2F1;
+    margin: 0;
+    padding: 0;
+    color: #1f3d3d;
+    
+}
+
+/* ===== Header ===== */
+header {
+    text-align: center;
+    padding: 30px 20px 15px;
+    background: linear-gradient(to right, #cce7e8, #79a7a8);
+    border-bottom: 3px solid #1a4d4d;
+
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 16px;
+    margin-top: 0;
+    font-style: italic;
+}
+
+/* ===== Navigation Table ===== */
+header table {
+    margin: 15px auto;
+    border-collapse: collapse;
+}
+
+header td {
+    padding: 8px 15px;
+}
+
+header a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #004d40;
+}
+
+header a:hover {
+    color: #ffffff;
+    background-color: #00796b;
+    padding: 6px 10px;
+    border-radius: 5px;
+}
+
+/* ===== Grades Table ===== */
+table {
+    margin: 30px auto;
+    width: 70%;
+    border-collapse: collapse;
+    background-color: #ffffff;;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+caption h3 {
+    margin: 15px 0;
+    color: #004d40;
+}
+
+/* Table Header */
+thead {
+    background-color: #00796b;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+}
+
+/* Table Rows */
+tbody tr:nth-child(even) {
+    background-color: #f2fafa;
+}
+
+tbody tr:hover {
+    background-color: #e0f2f1;
+    transition: 0.3s;
+}
+
+/* Footer Row */
+tfoot td {
+    background-color: #cce7e8;
+    font-weight: bold;
+}
+
+/* ===== GPA & Message ===== */
+h4 {
+    text-align: center;
+    font-size: 18px;
+    color: #004d40;
+}
+
+h3 em {
+    display: block;
+    text-align: center;
+    color: #00796b;
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: 40px;
+    padding: 20px 0;
+    text-align: center;
+    background: linear-gradient(to right, #cce7e8, #79a7a8);
+    border-top: 3px solid #1a4d4d;
+    color: #0d3d3d;
+    font-size: 14px;
+}
+
+/* Social Icons */
+footer img {
+    margin: 0 10px;
+    transition: transform 0.3s;
+    cursor: pointer;
+    padding-bottom: 10px;
+   
+}
+
+footer img:hover {
+    transform: scale(1.2);
+}
+/* ==============================
+   Responsive Design
+============================== */
+@media (max-width: 768px) {
+
+    /* Header */
+    header {
+        padding: 20px 10px;
+    }
+
+    header h1 {
+        font-size: 22px;
+        word-break: break-word;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    /* Navigation */
+    header table {
+        width: 100%;
+    }
+
+    header tr {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header td {
+        padding: 8px 0;
+    }
+
+    /* Grades Table */
+    table {
+        width: 95%;
+    }
+
+    /* Make table scroll instead of breaking */
+    .table-wrapper {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    th, td {
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 13px;
+        padding: 15px 10px;
+    }
+
+    footer img {
+        width: 28px;
+        margin: 5px;
+    }
+}
